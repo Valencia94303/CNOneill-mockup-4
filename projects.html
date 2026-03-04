@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | The Trophy Room</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .projects-hero {
+            height: 40vh;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+            color: white;
+        }
+
+        .projects-hero h1 {
+            font-size: 3rem;
+            margin-top: 4rem;
+        }
+
+        .filter-nav {
+            display: flex;
+            gap: 2rem;
+            padding: 2rem 5%;
+            background: white;
+            border-bottom: 1px solid var(--gray-light);
+            position: sticky;
+            top: 70px;
+            z-index: 900;
+        }
+
+        .filter-nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 700;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        .filter-nav a.active {
+            opacity: 1;
+            border-bottom: 2px solid var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo"><img
+                src="https://www.cnoneill.com/wp-content/uploads/2022/12/CN-ONeill-Electric-Inc-No-LN-Website.png"
+                alt="CN O'Neill Electric"></a>
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="projects.html" class="active">PROJECTS</a>
+            <a href="#">SAFETY</a>
+            <a href="#">BLOG</a>
+            <a href="#">CONTACT</a>
+            <a href="careers.html" class="btn-careers">CAREERS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects-hero">
+            <h1>THE TROPHY ROOM</h1>
+        </section>
+
+        <nav class="filter-nav">
+            <a href="#" class="active">ALL PROJECTS</a>
+            <a href="#medical">MEDICAL</a>
+            <a href="#education">EDUCATION</a>
+            <a href="#industrial">INDUSTRIAL/MECHANICAL</a>
+        </nav>
+
+        <section class="section" style="display: block; padding-top: 2rem;">
+            <h2 id="medical" style="margin-bottom: 2rem; color: var(--primary);">HEALTHCARE & MEDICAL</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=2070"
+                        alt="Kaiser">
+                    <div class="project-overlay">
+                        <h3>Kaiser Engineering Building</h3>
+                        <p>Oakland, CA | 32-Floor Fire Alarm Upgrade</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=2070"
+                        alt="UC Davis Med">
+                    <div class="project-overlay">
+                        <h3>UC Davis Medical Center</h3>
+                        <p>Sacramento, CA | IT Infrastructure Upgrades</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1586773860418-d3b979781a3d?auto=format&fit=crop&q=80&w=2070"
+                        alt="Clinic">
+                    <div class="project-overlay">
+                        <h3>Roseville Medical Office</h3>
+                        <p>Roseville, CA | Critical UPS Replacement</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 id="education" style="margin: 4rem 0 2rem; color: var(--primary);">EDUCATION & CAMPUS</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=2070"
+                        alt="UC Berkeley">
+                    <div class="project-overlay">
+                        <h3>UC Berkeley</h3>
+                        <p>Berkeley, CA | Campus-Wide Lighting & Residence Improvements</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=2070"
+                        alt="UC Davis">
+                    <div class="project-overlay">
+                        <h3>UC Davis Chemistry Annex</h3>
+                        <p>Davis, CA | MOCVD Lab Conversion</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1523050335392-93851179ae22?auto=format&fit=crop&q=80&w=2070"
+                        alt="Delta College">
+                    <div class="project-overlay">
+                        <h3>San Joaquin Delta College</h3>
+                        <p>Stockton, CA | Four-Building Fire Alarm Upgrade</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 id="industrial" style="margin: 4rem 0 2rem; color: var(--primary);">INDUSTRIAL & MECHANICAL SUPPORT</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=2070"
+                        alt="Cal Expo">
+                    <div class="project-overlay">
+                        <h3>Cal Expo</h3>
+                        <p>Sacramento, CA | Cooling Tower Electrical Integration</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?auto=format&fit=crop&q=80&w=2070"
+                        alt="Blue Shield">
+                    <div class="project-overlay">
+                        <h3>Blue Shield Lodi</h3>
+                        <p>Lodi, CA | Major HVAC Replacement Power</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1481277542470-605fe2fe42de?auto=format&fit=crop&q=80&w=2070"
+                        alt="Tracy Army Depot">
+                    <div class="project-overlay">
+                        <h3>Tracy Army Depot</h3>
+                        <p>Tracy, CA | Title 24 Lighting Retrofit</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="copyright">
+            <p>&copy; 2026 CN O'Neill Electric, Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
